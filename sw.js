@@ -1,4 +1,4 @@
-const CACHE = 'floorplan-shell-1abf795e19e3'
+const CACHE = 'floorplan-shell-3d47c8b33fce'
 const BASE = new URL(self.registration.scope).pathname
 const SHELL = [
   BASE,
